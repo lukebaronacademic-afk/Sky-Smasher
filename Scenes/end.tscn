@@ -1,0 +1,10 @@
+[gd_scene load_steps=2 format=3 uid="uid://dxy42wg3gqf2r"]
+
+[ext_resource type="Texture2D" uid="uid://draiprmneq538" path="res://Assets/sky smasher end screen.png" id="1_p5vj6"]
+
+[node name="End" type="Node2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(576, 320)
+scale = Vector2(4, 4)
+texture = ExtResource("1_p5vj6")

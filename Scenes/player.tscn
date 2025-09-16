@@ -1,0 +1,42 @@
+[gd_scene load_steps=7 format=3 uid="uid://b2m8r0robqnnc"]
+
+[ext_resource type="Script" path="res://Scripts/player.gd" id="1_bkh5l"]
+[ext_resource type="Texture2D" uid="uid://dj5jl5wi1ot3l" path="res://Assets/Sky Smasher player.png" id="2_7vgms"]
+[ext_resource type="AudioStream" uid="uid://dsm3bm7we4esn" path="res://Assets/sounds/click.wav" id="3_ay357"]
+[ext_resource type="AudioStream" uid="uid://bg8tb1s1whpdx" path="res://Assets/sounds/hitHurt.wav" id="4_eplwm"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_q5svb"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_7vgms")
+}],
+"loop": true,
+"name": &"default",
+"speed": 5.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_apf7g"]
+size = Vector2(12, 12)
+
+[node name="Player" type="CharacterBody2D"]
+collision_layer = 2
+up_direction = Vector2(0, 1)
+floor_block_on_wall = false
+script = ExtResource("1_bkh5l")
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+position = Vector2(7.45058e-08, -7)
+scale = Vector2(0.8, 0.8)
+sprite_frames = SubResource("SpriteFrames_q5svb")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+visible = false
+position = Vector2(0, -7)
+shape = SubResource("RectangleShape2D_apf7g")
+
+[node name="ClickAudio" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("3_ay357")
+
+[node name="LandAudio" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("4_eplwm")

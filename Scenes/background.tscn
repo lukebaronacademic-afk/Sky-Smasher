@@ -1,0 +1,24 @@
+[gd_scene load_steps=5 format=3 uid="uid://cjxq1abgjwyj3"]
+
+[ext_resource type="Texture2D" uid="uid://cgmj6n5sqwsop" path="res://Assets/background1.png" id="1_0j5pb"]
+[ext_resource type="Texture2D" uid="uid://bgrdslt337fqm" path="res://Assets/background2.png" id="2_kxc8i"]
+[ext_resource type="Texture2D" uid="uid://d1et1r3ykcwnd" path="res://Assets/background3.png" id="3_jge7t"]
+[ext_resource type="Texture2D" uid="uid://b3hhqpfaxq2w3" path="res://Assets/background4a.png" id="4_xuvin"]
+
+[node name="Background" type="Node2D"]
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("1_0j5pb")
+
+[node name="Sprite2D2" type="Sprite2D" parent="."]
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("2_kxc8i")
+
+[node name="Sprite2D3" type="Sprite2D" parent="."]
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("3_jge7t")
+
+[node name="Sprite2D4" type="Sprite2D" parent="."]
+scale = Vector2(0.5, 0.5)
+texture = ExtResource("4_xuvin")

@@ -1,0 +1,12 @@
+[gd_scene load_steps=4 format=3 uid="uid://beutmj8fo7e0i"]
+
+[ext_resource type="Script" path="res://Scripts/game.gd" id="1_c30o4"]
+[ext_resource type="PackedScene" uid="uid://p12vcxm44r84" path="res://Scenes/title_screen.tscn" id="2_tava8"]
+[ext_resource type="PackedScene" uid="uid://b8qwmhgn6a658" path="res://Scenes/credits.tscn" id="3_cf5as"]
+
+[node name="Game" type="Node2D"]
+script = ExtResource("1_c30o4")
+
+[node name="TitleScreen" parent="." instance=ExtResource("2_tava8")]
+
+[node name="Credits" parent="." instance=ExtResource("3_cf5as")]
